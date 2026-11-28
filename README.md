@@ -1,10 +1,19 @@
-# Educational Course Selling Platform Content Management System 
+# Educational Course Selling Platform — Admin Panel & CMS 🎓
 
-![Node.js](https://img.shields.io/badge/Node.js-v16+-green.svg)
-![Express](https://img.shields.io/badge/Express-v4.x-blue.svg)
-![React](https://img.shields.io/badge/React-v18+-61DAFB.svg)
+> **Production-Ready MERN Content Management System** — End-to-end backend and admin dashboard for managing online courses, discount coupons, payment approvals, career applications, and user notifications.
 
-A full-stack Educational Course Selling Platform Content Management System  with user-friendly admin panel, built with the MERN stack (MongoDB, Express.js, React.js, Node.js).
+![Node.js](https://img.shields.io/badge/Node.js-v16+-339933?style=flat-square&logo=node.js)
+![Express](https://img.shields.io/badge/Express-v4.x-000000?style=flat-square&logo=express)
+![React](https://img.shields.io/badge/React-TypeScript-61DAFB?style=flat-square&logo=react)
+![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=flat-square&logo=mongodb)
+
+```mermaid
+flowchart LR
+    A[Admin / Student] --> FE[React + TypeScript + Material UI]
+    FE -->|JWT Protected Requests| API[Express REST API]
+    API --> DB[(MongoDB)]
+    API --> CLD[(Cloudinary Media)]
+```
 
 ## 🌟 Features
 
